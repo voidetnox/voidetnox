@@ -63,7 +63,7 @@ text { font-family: 'VNM', 'JetBrains Mono', ui-monospace, Menlo, Consolas, mono
 <line x1="800" y1="164" x2="1110" y2="164" stroke="#2a2233"/>
 <g font-size="16" fill="#e8e2ec">
   <text class="row" style="animation-delay:.2s" x="798" y="196"><tspan fill="#c4a7e7">officium</tspan><tspan x="886">DevOps · SRE</tspan></text>
-  <text class="row" style="animation-delay:.4s" x="798" y="224"><tspan fill="#c4a7e7">vigilia</tspan><tspan x="886">10+ years in prod</tspan></text>
+  <text class="row" style="animation-delay:.4s" x="798" y="224"><tspan fill="#c4a7e7">vigilia</tspan><tspan x="886">17 years in prod</tspan></text>
   <text class="row" style="animation-delay:.6s" x="798" y="252"><tspan fill="#c4a7e7">arma</tspan><tspan x="886">Mimir · Grafana · Alloy</tspan></text>
   <text class="row" style="animation-delay:.8s" x="798" y="280"><tspan fill="#c4a7e7">regnum</tspan><tspan x="886">Kubernetes · Terraform</tspan></text>
   <text class="row" style="animation-delay:1s" x="798" y="308"><tspan fill="#c4a7e7">lingua</tspan><tspan x="886">Go · Bash · Python</tspan></text>
