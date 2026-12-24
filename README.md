@@ -63,6 +63,7 @@ By night I bring up the **Pixel 9 Pro (caiman)** for [Omamobile](https://github.
 - **Gjallarhorn is for Ragnarök.** If nobody has to act, it is a dashboard, not a page.
 - **Every label feeds Fenrir.** Cardinality is paid for in memory, forever.
 - **A silent raven may be a dead one.** A quiet graph may just be a dead scraper.
+- **Steer by the Vegvísir.** The helm of Kubernetes has seven spokes, the old northern compass has eight. Both exist so you do not get lost in the storm.
 
 ## ᚼ Mímisbrunnr
 
