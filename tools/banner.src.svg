@@ -1,18 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="400" viewBox="0 0 1200 400">
 <defs>
-  <radialGradient id="glow" cx="80%" cy="30%" r="70%">
-    <stop offset="0" stop-color="#2a1a35"/><stop offset="1" stop-color="#0b0a0f"/>
+  <radialGradient id="glow" cx="78%" cy="20%" r="75%">
+    <stop offset="0" stop-color="#132029"/><stop offset="1" stop-color="#0a0d12"/>
   </radialGradient>
-  <linearGradient id="blood" x1="0" x2="1"><stop offset="0" stop-color="#a3243b"/><stop offset="1" stop-color="#c4a7e7"/></linearGradient>
-  <clipPath id="window"><path d="M770 372 V176 Q770 84 955 34 Q1140 84 1140 176 V372 Z"/></clipPath>
+  <linearGradient id="aurora" x1="0" x2="1"><stop offset="0" stop-color="#6fd3b8" stop-opacity="0"/><stop offset=".35" stop-color="#6fd3b8"/><stop offset=".7" stop-color="#8f7ad9"/><stop offset="1" stop-color="#8f7ad9" stop-opacity="0"/></linearGradient>
+  <linearGradient id="ember" x1="0" x2="1"><stop offset="0" stop-color="#b3362f"/><stop offset="1" stop-color="#c9a24a"/></linearGradient>
+  <path id="band" d="M796 372 L793 192 Q795 88 955 58 Q1115 88 1117 192 L1114 372"/>
+  <clipPath id="stone"><path d="M780 372 L776 190 Q778 72 955 40 Q1132 72 1134 190 L1130 372 Z"/></clipPath>
 </defs>
 <style>
 /*FONTS*/
 text { font-family: 'VNM', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace; }
-.bl { font-family: 'VNB', 'UnifrakturMaguntia', 'Old English Text MT', serif; }
-.b { font-weight: 700; }
+.ti { font-family: 'VNT', 'Cinzel Decorative', serif; font-weight: 700; }
+.rn { font-family: 'VNR', 'Noto Sans Runic', sans-serif; }
 .star { animation: tw 4s ease-in-out infinite; }
 @keyframes tw { 0%, 100% { opacity: .25; } 50% { opacity: 1; } }
+.aur { animation: aur 14s ease-in-out infinite; }
+@keyframes aur { 0%, 100% { opacity: .10; transform: translateX(0); } 50% { opacity: .28; transform: translateX(-30px); } }
 .say { opacity: 0; animation: say 20s infinite; }
 .say:first-of-type { opacity: 1; }
 .say:nth-of-type(2) { animation-delay: 5s; }
@@ -21,52 +25,59 @@ text { font-family: 'VNM', 'JetBrains Mono', ui-monospace, Menlo, Consolas, mono
 @keyframes say { 0% { opacity: 0; } 4%, 21% { opacity: 1; } 25%, 100% { opacity: 0; } }
 .row { animation: in .8s ease-out backwards; }
 @keyframes in { from { opacity: 0; } to { opacity: 1; } }
-.candle { animation: fl 2.4s ease-in-out infinite; transform-origin: 66px 349px; }
-@keyframes fl { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(.8) translateY(2px); } }
-@media (prefers-reduced-motion: reduce) { .star, .say, .row, .candle { animation: none; opacity: 1; } .say ~ .say { display: none; } }
+.fire { animation: fl 1.8s ease-in-out infinite; transform-origin: 70px 366px; }
+@keyframes fl { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(.82) scaleX(1.06); } }
+@media (prefers-reduced-motion: reduce) { .star, .aur, .say, .row, .fire { animation: none; opacity: 1; } .aur { opacity: .2; } .say ~ .say { display: none; } }
 </style>
 <rect width="1200" height="400" fill="url(#glow)"/>
-<rect x="10" y="10" width="1180" height="380" fill="none" stroke="#2a2233" stroke-width="2"/>
-<rect x="16" y="16" width="1168" height="368" fill="none" stroke="#1b1622" stroke-width="1"/>
-<g fill="#a3243b"><path d="M10 10 h22 l-22 22z"/><path d="M1190 10 h-22 l22 22z"/><path d="M10 390 h22 l-22 -22z"/><path d="M1190 390 h-22 l22 -22z"/></g>
+<g fill="none" stroke="url(#aurora)" stroke-linecap="round">
+  <path class="aur" d="M-40 70 C 200 20, 420 120, 700 60 S 1100 10, 1260 70" stroke-width="26"/>
+  <path class="aur" style="animation-delay:-5s" d="M-40 110 C 260 60, 500 150, 760 96 S 1120 60, 1260 120" stroke-width="14"/>
+  <path class="aur" style="animation-delay:-9s" d="M-40 40 C 300 0, 560 70, 820 30 S 1140 0, 1260 40" stroke-width="10"/>
+</g>
+<rect x="10" y="10" width="1180" height="380" fill="none" stroke="#1e2a33" stroke-width="2"/>
+<rect x="16" y="16" width="1168" height="368" fill="none" stroke="#141c23" stroke-width="1"/>
+<g fill="none" stroke="#c9a24a" stroke-width="2"><path d="M10 40 V10 H40 M18 30 V18 H30"/><path d="M1190 40 V10 H1160 M1182 30 V18 H1170"/><path d="M10 360 V390 H40 M18 370 V382 H30"/><path d="M1190 360 V390 H1160 M1182 370 V382 H1170"/></g>
 
-<text x="60" y="76" font-size="14" letter-spacing="5" fill="#8a7f94">DEVOPS · SRE · OBSERVABILITY · LINUX</text>
-<text x="56" y="182" font-size="112" class="bl" fill="#e8e2ec">Void Et Nox</text>
-<text x="62" y="222" font-size="17" letter-spacing="3" fill="#c4a7e7"><tspan fill="#a3243b">✠</tspan> in summo noctis profundae</text>
+<text x="60" y="76" font-size="14" letter-spacing="5" fill="#7d8a94">DEVOPS · SRE · OBSERVABILITY · LINUX</text>
+<text x="56" y="172" font-size="84" class="ti" fill="#e6edf0">Void Et Nox</text>
+<text x="62" y="216" font-size="17" letter-spacing="2" fill="#6fd3b8"><tspan class="rn" fill="#c9a24a">ᚼ</tspan> Huginn ok Muninn fljúga hverjan dag</text>
 
-<g font-size="18" fill="#8a7f94">
-  <text class="say" x="60" y="288"><tspan fill="#a3243b">†</tspan> keeping watch over production through the long night</text>
-  <text class="say" x="60" y="288"><tspan fill="#a3243b">†</tspan> every series leaves a ghost; I find it</text>
-  <text class="say" x="60" y="288"><tspan fill="#a3243b">†</tspan> alerts that wake you only for a reason</text>
-  <text class="say" x="60" y="288"><tspan fill="#a3243b">†</tspan> by night: mainline Linux on a Pixel 9 Pro</text>
+<g font-size="18" fill="#7d8a94">
+  <text class="say" x="60" y="282"><tspan class="rn" fill="#b3362f">ᛘ</tspan> standing watch over production through the long winter</text>
+  <text class="say" x="60" y="282"><tspan class="rn" fill="#b3362f">ᛘ</tspan> Huginn brings the metrics, Muninn keeps the logs</text>
+  <text class="say" x="60" y="282"><tspan class="rn" fill="#b3362f">ᛘ</tspan> the horn sounds only when someone has to rise</text>
+  <text class="say" x="60" y="282"><tspan class="rn" fill="#b3362f">ᛘ</tspan> by night: mainline Linux on a Pixel 9 Pro</text>
 </g>
 
 <g>
-  <path class="candle" d="M66 330 q-7 10 0 19 q7 -9 0 -19z" fill="#e0a458"/>
-  <rect x="61" y="349" width="10" height="18" fill="#e8e2ec" opacity=".85"/>
-  <rect x="84" y="357" width="560" height="2" fill="url(#blood)"/>
+  <path class="fire" d="M70 330 q-12 16 -4 30 q-2 -10 6 -16 q-1 8 6 12 q6 -14 -8 -26z" fill="#c9a24a"/>
+  <path class="fire" style="animation-delay:-.6s" d="M70 342 q-6 9 -2 18 q4 -6 6 -12 q4 6 2 12 q4 -10 -6 -18z" fill="#b3362f"/>
+  <path d="M58 368 l24 -6 M58 362 l24 6" stroke="#5a4a3a" stroke-width="3"/>
+  <rect x="96" y="364" width="548" height="2" fill="url(#ember)"/>
 </g>
 
-<path d="M770 372 V176 Q770 84 955 34 Q1140 84 1140 176 V372 Z" fill="#110d16" stroke="#2a2233" stroke-width="2"/>
-<path d="M782 372 V180 Q782 96 955 48 Q1128 96 1128 180 V372" fill="none" stroke="#1f1828" stroke-width="1"/>
-<g clip-path="url(#window)">
-  <circle cx="955" cy="112" r="28" fill="#e8e2ec"/>
-  <circle cx="966" cy="104" r="26" fill="#110d16"/>
-  <g fill="#e8e2ec">
-    <circle class="star" cx="880" cy="96" r="1.6"/>
-    <circle class="star" style="animation-delay:1.3s" cx="1030" cy="88" r="1.4"/>
-    <circle class="star" style="animation-delay:2.1s" cx="1072" cy="132" r="1.2"/>
-    <circle class="star" style="animation-delay:.7s" cx="840" cy="146" r="1.2"/>
-    <circle class="star" style="animation-delay:2.8s" cx="1004" cy="58" r="1"/>
+<path d="M780 372 L776 190 Q778 72 955 40 Q1132 72 1134 190 L1130 372 Z" fill="#0e1419" stroke="#24323c" stroke-width="2"/>
+<path d="M806 372 L803 194 Q805 102 955 74 Q1105 102 1107 194 L1104 372" fill="none" stroke="#1b252d"/>
+<text font-size="13" letter-spacing="5.4" fill="#b3362f" opacity=".85"><textPath class="rn" xlink:href="#band" href="#band" startOffset="1%">ᚼᚢᚴᛁᚾ᛫ᚢᚴ᛫ᛘᚢᚾᛁᚾ᛫ᚠᛚᛁᚢᚴᛅ᛫ᚼᚢᛅᚱᛁᛅᚾ᛫ᛏᛅᚴ᛫ᚢᚠᛁᚱ᛫ᛁᛅᚱᛏᚼᚢᛁ᛫ᚢᛁᛏᛅ᛫ᚢᚴ᛫ᚼᛁᚢᛅᚱᛏ᛫ᛚᛅᚾᛏ</textPath></text>
+<g clip-path="url(#stone)">
+  <circle cx="955" cy="118" r="24" fill="#e6edf0"/>
+  <circle cx="965" cy="111" r="22" fill="#0e1419"/>
+  <g fill="#e6edf0">
+    <circle class="star" cx="888" cy="110" r="1.6"/>
+    <circle class="star" style="animation-delay:1.3s" cx="1022" cy="98" r="1.4"/>
+    <circle class="star" style="animation-delay:2.1s" cx="1060" cy="140" r="1.2"/>
+    <circle class="star" style="animation-delay:.7s" cx="852" cy="150" r="1.2"/>
+    <circle class="star" style="animation-delay:2.8s" cx="1000" cy="80" r="1"/>
   </g>
 </g>
-<line x1="800" y1="164" x2="1110" y2="164" stroke="#2a2233"/>
-<g font-size="16" fill="#e8e2ec">
-  <text class="row" style="animation-delay:.2s" x="798" y="196"><tspan fill="#c4a7e7">officium</tspan><tspan x="886">DevOps · SRE</tspan></text>
-  <text class="row" style="animation-delay:.4s" x="798" y="224"><tspan fill="#c4a7e7">vigilia</tspan><tspan x="886">17 years in prod</tspan></text>
-  <text class="row" style="animation-delay:.6s" x="798" y="252"><tspan fill="#c4a7e7">arma</tspan><tspan x="886">Mimir · Grafana · Alloy</tspan></text>
-  <text class="row" style="animation-delay:.8s" x="798" y="280"><tspan fill="#c4a7e7">regnum</tspan><tspan x="886">Kubernetes · Terraform</tspan></text>
-  <text class="row" style="animation-delay:1s" x="798" y="308"><tspan fill="#c4a7e7">lingua</tspan><tspan x="886">Go · Bash · Python</tspan></text>
-  <text class="row" style="animation-delay:1.2s" x="798" y="336"><tspan fill="#c4a7e7">nox</tspan><tspan x="886">Linux on phones</tspan></text>
+<line x1="822" y1="166" x2="1088" y2="166" stroke="#24323c"/>
+<g font-size="16" fill="#e6edf0">
+  <text class="row" style="animation-delay:.2s" x="816" y="196"><tspan fill="#6fd3b8">starf</tspan><tspan x="872">DevOps · SRE</tspan></text>
+  <text class="row" style="animation-delay:.4s" x="816" y="224"><tspan fill="#6fd3b8">vetr</tspan><tspan x="872">17 winters in prod</tspan></text>
+  <text class="row" style="animation-delay:.6s" x="816" y="252"><tspan fill="#6fd3b8">vápn</tspan><tspan x="872">Mimir · Grafana · Alloy</tspan></text>
+  <text class="row" style="animation-delay:.8s" x="816" y="280"><tspan fill="#6fd3b8">ríki</tspan><tspan x="872">Kubernetes · Helm</tspan></text>
+  <text class="row" style="animation-delay:1s" x="816" y="308"><tspan fill="#6fd3b8">tunga</tspan><tspan x="872">Go · Bash · Python</tspan></text>
+  <text class="row" style="animation-delay:1.2s" x="816" y="336"><tspan fill="#6fd3b8">nótt</tspan><tspan x="872">Linux on phones</tspan></text>
 </g>
 </svg>
