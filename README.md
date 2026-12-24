@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" alt="Void Et Nox: DevOps, SRE and observability. Huginn ok Muninn fljúga hverjan dag" width="100%">
+<img src="assets/banner.svg" alt="Void Et Nox: DevOps, SRE and o11y. Huginn ok Muninn fljúga hverjan dag" width="100%">
 
 <p align="center">
   <img src="https://img.shields.io/badge/Grafana-Mimir%20·%20Loki%20·%20Alloy-6fd3b8?style=for-the-badge&labelColor=0a0d12&logo=grafana&logoColor=6fd3b8" alt="Grafana stack">
@@ -9,11 +9,11 @@
   <a href="https://www.linkedin.com/in/niyaz-s-6294a5229"><img src="https://img.shields.io/badge/LinkedIn-send%20a%20raven-b3362f?style=for-the-badge&labelColor=0a0d12&logo=linkedin&logoColor=e6edf0" alt="LinkedIn"></a>
 </p>
 
-<p align="center"><sub>ᚼ &nbsp; DevOps · SRE · Observability &nbsp; ᚼ</sub></p>
+<p align="center"><sub>ᚼ &nbsp; DevOps · SRE · o11y &nbsp; ᚼ</sub></p>
 
 ## ᚼ Vörðr
 
-DevOps engineer with 17 years in the trade, from helpdesk to Staff SRE, now deep in SRE and observability: building, running and keeping production visible. My work is the part nobody sees when it goes right: metrics that scale to billions of series, logs and traces you can actually query, and alerts that only wake a human for a reason. Most of it lives in private repos; this page is what happens after dark.
+DevOps engineer with 17 years in the trade, from helpdesk to Staff SRE, now deep in SRE and o11y: building, running and keeping production visible. My work is the part nobody sees when it goes right: metrics that scale to billions of series, logs and traces you can actually query, and alerts that only wake a human for a reason. Most of it lives in private repos; this page is what happens after dark.
 
 ## ᚼ Saga
 

@@ -41,7 +41,7 @@ text { font-family: 'VNM', 'JetBrains Mono', ui-monospace, Menlo, Consolas, mono
 <rect x="16" y="16" width="1168" height="368" fill="none" stroke="#141c23" stroke-width="1"/>
 <g fill="none" stroke="#c9a24a" stroke-width="2"><path d="M10 40 V10 H40 M18 30 V18 H30"/><path d="M1190 40 V10 H1160 M1182 30 V18 H1170"/><path d="M10 360 V390 H40 M18 370 V382 H30"/><path d="M1190 360 V390 H1160 M1182 370 V382 H1170"/></g>
 
-<text x="60" y="76" font-size="14" letter-spacing="5" fill="#7d8a94">DEVOPS · SRE · OBSERVABILITY · LINUX</text>
+<text x="60" y="76" font-size="14" letter-spacing="5" fill="#7d8a94">DEVOPS · SRE · O11Y · LINUX</text>
 <text x="56" y="172" font-size="84" class="ti" fill="#e6edf0">Void Et Nox</text>
 <text x="62" y="216" font-size="17" letter-spacing="2" fill="#6fd3b8"><tspan class="rn" fill="#c9a24a">ᚼ</tspan> Huginn ok Muninn fljúga hverjan dag</text>
 
