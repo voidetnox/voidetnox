@@ -6,9 +6,10 @@
   <img src="https://img.shields.io/badge/Kubernetes-Argo%20CD-c4a7e7?style=for-the-badge&labelColor=0b0a0f&logo=kubernetes&logoColor=c4a7e7" alt="Kubernetes">
   <img src="https://img.shields.io/badge/Terraform-Helm-c4a7e7?style=for-the-badge&labelColor=0b0a0f&logo=terraform&logoColor=c4a7e7" alt="Terraform">
   <img src="https://img.shields.io/badge/Linux-mainline-a3243b?style=for-the-badge&labelColor=0b0a0f&logo=linux&logoColor=e8e2ec" alt="Linux">
+  <a href="https://www.linkedin.com/in/niyaz-s-6294a5229"><img src="https://img.shields.io/badge/LinkedIn-summon-a3243b?style=for-the-badge&labelColor=0b0a0f&logo=linkedin&logoColor=e8e2ec" alt="LinkedIn"></a>
 </p>
 
-<p align="center"><sub>✠ &nbsp; DevOps · SRE · Observability · Kazakhstan &nbsp; ✠</sub></p>
+<p align="center"><sub>✠ &nbsp; DevOps · SRE · Observability &nbsp; ✠</sub></p>
 
 ## ✠ Vigilia
 
