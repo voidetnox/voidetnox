@@ -14,6 +14,8 @@ text { font-family: 'VNM', 'JetBrains Mono', ui-monospace, Menlo, Consolas, mono
 .ti { font-family: 'VNT', 'Cinzel Decorative', serif; font-weight: 700; }
 .rn { font-family: 'VNR', 'Noto Sans Runic', sans-serif; }
 .star { animation: tw 4s ease-in-out infinite; }
+.vegvisir { animation: spin 90s linear infinite; transform-origin: 955px 116px; }
+@keyframes spin { to { transform: rotate(360deg); } }
 @keyframes tw { 0%, 100% { opacity: .25; } 50% { opacity: 1; } }
 .aur { animation: aur 14s ease-in-out infinite; }
 @keyframes aur { 0%, 100% { opacity: .10; transform: translateX(0); } 50% { opacity: .28; transform: translateX(-30px); } }
@@ -27,7 +29,7 @@ text { font-family: 'VNM', 'JetBrains Mono', ui-monospace, Menlo, Consolas, mono
 @keyframes in { from { opacity: 0; } to { opacity: 1; } }
 .fire { animation: fl 1.8s ease-in-out infinite; transform-origin: 70px 366px; }
 @keyframes fl { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(.82) scaleX(1.06); } }
-@media (prefers-reduced-motion: reduce) { .star, .aur, .say, .row, .fire { animation: none; opacity: 1; } .aur { opacity: .2; } .say ~ .say { display: none; } }
+@media (prefers-reduced-motion: reduce) { .star, .aur, .say, .row, .fire, .vegvisir { animation: none; opacity: 1; } .aur { opacity: .2; } .say ~ .say { display: none; } }
 </style>
 <rect width="1200" height="400" fill="url(#glow)"/>
 <g fill="none" stroke="url(#aurora)" stroke-linecap="round">
@@ -61,8 +63,7 @@ text { font-family: 'VNM', 'JetBrains Mono', ui-monospace, Menlo, Consolas, mono
 <path d="M806 372 L803 194 Q805 102 955 74 Q1105 102 1107 194 L1104 372" fill="none" stroke="#1b252d"/>
 <text font-size="13" letter-spacing="5.4" fill="#b3362f" opacity=".85"><textPath class="rn" xlink:href="#band" href="#band" startOffset="1%">ᚼᚢᚴᛁᚾ᛫ᚢᚴ᛫ᛘᚢᚾᛁᚾ᛫ᚠᛚᛁᚢᚴᛅ᛫ᚼᚢᛅᚱᛁᛅᚾ᛫ᛏᛅᚴ᛫ᚢᚠᛁᚱ᛫ᛁᛅᚱᛏᚼᚢᛁ᛫ᚢᛁᛏᛅ᛫ᚢᚴ᛫ᚼᛁᚢᛅᚱᛏ᛫ᛚᛅᚾᛏ</textPath></text>
 <g clip-path="url(#stone)">
-  <circle cx="955" cy="118" r="24" fill="#e6edf0"/>
-  <circle cx="965" cy="111" r="22" fill="#0e1419"/>
+  <g class="vegvisir" fill="none" stroke="#c9a24a" stroke-width="2" stroke-linecap="round"><circle cx="955" cy="116" r="42" stroke="#24323c"/><circle cx="955" cy="116" r="3.5"/><path d="M955.0 110.0 L955.0 86.0 M955.0 86.0 L948.0 80.0 M955.0 86.0 L962.0 80.0 M955.0 86.0 L955.0 79.0 M959.2 111.8 L976.2 94.8 M964.9 97.6 L973.4 106.1 M969.8 92.7 L978.3 101.2 M961.0 116.0 L982.0 116.0 M959.2 120.2 L976.2 137.2 M972.0 133.0 L983.3 134.4 M972.0 133.0 L973.4 144.3 M955.0 122.0 L955.0 143.0 M961.0 134.0 L949.0 134.0 M950.8 120.2 L933.8 137.2 M943.0 137.9 L933.1 137.9 M933.1 128.0 L933.1 137.9 M947.9 131.6 L939.4 123.1 M949.0 116.0 L925.0 116.0 M939.0 121.0 L939.0 111.0 M933.0 122.0 L933.0 110.0 M927.0 123.0 L927.0 109.0 M950.8 111.8 L933.8 94.8 M933.8 94.8 L929.5 99.0 M929.5 99.0 L933.8 103.3 M939.4 100.4 L943.7 96.2 M943.7 96.2 L947.9 100.4"/><circle cx="986.0" cy="116.0" r="4"/><circle cx="955.0" cy="147.0" r="4"/></g>
   <g fill="#e6edf0">
     <circle class="star" cx="888" cy="110" r="1.6"/>
     <circle class="star" style="animation-delay:1.3s" cx="1022" cy="98" r="1.4"/>
