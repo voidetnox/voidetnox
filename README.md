@@ -1,0 +1,65 @@
+<img src="assets/banner.svg" alt="Void Et Nox: SRE and observability, in summo noctis profundae" width="100%">
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Grafana-Mimir%20·%20Loki%20·%20Alloy-c4a7e7?style=for-the-badge&labelColor=0b0a0f&logo=grafana&logoColor=c4a7e7" alt="Grafana stack">
+  <img src="https://img.shields.io/badge/Prometheus-Alertmanager-c4a7e7?style=for-the-badge&labelColor=0b0a0f&logo=prometheus&logoColor=c4a7e7" alt="Prometheus">
+  <img src="https://img.shields.io/badge/Kubernetes-Argo%20CD-c4a7e7?style=for-the-badge&labelColor=0b0a0f&logo=kubernetes&logoColor=c4a7e7" alt="Kubernetes">
+  <img src="https://img.shields.io/badge/Terraform-Helm-c4a7e7?style=for-the-badge&labelColor=0b0a0f&logo=terraform&logoColor=c4a7e7" alt="Terraform">
+  <img src="https://img.shields.io/badge/Linux-mainline-a3243b?style=for-the-badge&labelColor=0b0a0f&logo=linux&logoColor=e8e2ec" alt="Linux">
+</p>
+
+<p align="center"><sub>✠ &nbsp; SRE · Observability · Kazakhstan &nbsp; ✠</sub></p>
+
+## ✠ Vigilia
+
+Ten-plus years of keeping production visible. My work is the part nobody sees when it goes right: metrics that scale to billions of series, logs and traces you can actually query, and alerts that only wake a human for a reason. Most of it lives in private repos; this page is what happens after dark.
+
+## ✠ Nunc · mainline Linux on a Pixel 9 Pro
+
+<img src="assets/caiman.webp" alt="Omarchy on a Pixel 9 Pro: quick settings with Wi-Fi, LTE and brightness, launcher with Chromium, Files, Foot and Write" width="260" align="right">
+
+By night I bring up the **Pixel 9 Pro (caiman)** for [Omamobile](https://github.com/omamobile/omamobile): Omarchy, Arch Linux ARM and Hyprland on a mainline kernel.
+
+| Piece | Where |
+|---|---|
+| Board device tree for caiman | [linux-omamobile](https://github.com/omamobile/linux-omamobile) |
+| CM4 panel driver, `gs-decon` bring-up on it | [linux-omamobile](https://github.com/omamobile/linux-omamobile) |
+| `max77779`: battery power, charge thresholds | [linux-omamobile](https://github.com/omamobile/linux-omamobile) |
+| `gs101-pmu` power domains for Zuma Pro | [linux-omamobile](https://github.com/omamobile/linux-omamobile) |
+| Device package, modem state, rescue logging | [omamobile](https://github.com/omamobile/omamobile) |
+
+**[All my upstream PRs →](https://github.com/pulls?q=is%3Apr+author%3Avoidetnox+org%3Aomamobile)** · <sub>work in progress, not a daily phone yet</sub>
+
+<br clear="right">
+
+## ✠ Arma
+
+<table>
+<tr>
+<td width="50%" valign="top"><b>Signals</b><br>Mimir, Prometheus, Alertmanager, Loki, Tempo, Grafana. Collection with Alloy, Beyla and Vector over OTLP.</td>
+<td width="50%" valign="top"><b>Platform</b><br>Kubernetes on AWS, Argo CD, Helm, Terraform, Vault.</td>
+</tr>
+<tr>
+<td valign="top"><b>On-call</b><br>PagerDuty routing, alert coverage, SLOs, postmortems.</td>
+<td valign="top"><b>Code</b><br>Go, Bash, Python. Exporters, tooling, and the occasional kernel driver.</td>
+</tr>
+</table>
+
+## ✠ Principia
+
+- **Memento mori.** Every pod dies. Design for it, then alert on what is left.
+- **An alert is a summons.** If nobody has to act, it is a dashboard, not a page.
+- **Cardinality is a debt.** Every label is paid for in memory, forever.
+- **Trust the signal, not the silence.** A quiet graph may just be a dead scraper.
+
+## ✠ Liber rationum
+
+<img src="assets/stats.svg" alt="GitHub contributions and upstream work" width="100%">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/voidetnox/voidetnox/output/serpent-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/voidetnox/voidetnox/output/serpent-light.svg">
+  <img alt="Contribution serpent" src="https://raw.githubusercontent.com/voidetnox/voidetnox/output/serpent-dark.svg" width="100%">
+</picture>
+
+<p align="center"><sub>𝕴𝖓 𝖘𝖚𝖒𝖒𝖔 𝖓𝖔𝖈𝖙𝖎𝖘 𝖕𝖗𝖔𝖋𝖚𝖓𝖉𝖆𝖊</sub></p>

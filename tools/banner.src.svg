@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400">
+<defs>
+  <radialGradient id="glow" cx="80%" cy="30%" r="70%">
+    <stop offset="0" stop-color="#2a1a35"/><stop offset="1" stop-color="#0b0a0f"/>
+  </radialGradient>
+  <linearGradient id="blood" x1="0" x2="1"><stop offset="0" stop-color="#a3243b"/><stop offset="1" stop-color="#c4a7e7"/></linearGradient>
+  <clipPath id="window"><path d="M770 372 V176 Q770 84 955 34 Q1140 84 1140 176 V372 Z"/></clipPath>
+</defs>
+<style>
+/*FONTS*/
+text { font-family: 'VNM', 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace; }
+.bl { font-family: 'VNB', 'UnifrakturMaguntia', 'Old English Text MT', serif; }
+.b { font-weight: 700; }
+.star { animation: tw 4s ease-in-out infinite; }
+@keyframes tw { 0%, 100% { opacity: .25; } 50% { opacity: 1; } }
+.say { opacity: 0; animation: say 20s infinite; }
+.say:first-of-type { opacity: 1; }
+.say:nth-of-type(2) { animation-delay: 5s; }
+.say:nth-of-type(3) { animation-delay: 10s; }
+.say:nth-of-type(4) { animation-delay: 15s; }
+@keyframes say { 0% { opacity: 0; } 4%, 21% { opacity: 1; } 25%, 100% { opacity: 0; } }
+.row { animation: in .8s ease-out backwards; }
+@keyframes in { from { opacity: 0; } to { opacity: 1; } }
+.candle { animation: fl 2.4s ease-in-out infinite; transform-origin: 66px 349px; }
+@keyframes fl { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(.8) translateY(2px); } }
+@media (prefers-reduced-motion: reduce) { .star, .say, .row, .candle { animation: none; opacity: 1; } .say ~ .say { display: none; } }
+</style>
+<rect width="1200" height="400" fill="url(#glow)"/>
+<rect x="10" y="10" width="1180" height="380" fill="none" stroke="#2a2233" stroke-width="2"/>
+<rect x="16" y="16" width="1168" height="368" fill="none" stroke="#1b1622" stroke-width="1"/>
+<g fill="#a3243b"><path d="M10 10 h22 l-22 22z"/><path d="M1190 10 h-22 l22 22z"/><path d="M10 390 h22 l-22 -22z"/><path d="M1190 390 h-22 l22 -22z"/></g>
+
+<text x="60" y="76" font-size="14" letter-spacing="5" fill="#8a7f94">SRE · OBSERVABILITY · KAZAKHSTAN</text>
+<text x="56" y="182" font-size="112" class="bl" fill="#e8e2ec">Void Et Nox</text>
+<text x="62" y="222" font-size="17" letter-spacing="3" fill="#c4a7e7"><tspan fill="#a3243b">✠</tspan> in summo noctis profundae</text>
+
+<g font-size="18" fill="#8a7f94">
+  <text class="say" x="60" y="288"><tspan fill="#a3243b">†</tspan> keeping watch over production through the long night</text>
+  <text class="say" x="60" y="288"><tspan fill="#a3243b">†</tspan> every series leaves a ghost; I find it</text>
+  <text class="say" x="60" y="288"><tspan fill="#a3243b">†</tspan> alerts that wake you only for a reason</text>
+  <text class="say" x="60" y="288"><tspan fill="#a3243b">†</tspan> by night: mainline Linux on a Pixel 9 Pro</text>
+</g>
+
+<g>
+  <path class="candle" d="M66 330 q-7 10 0 19 q7 -9 0 -19z" fill="#e0a458"/>
+  <rect x="61" y="349" width="10" height="18" fill="#e8e2ec" opacity=".85"/>
+  <rect x="84" y="357" width="560" height="2" fill="url(#blood)"/>
+</g>
+
+<path d="M770 372 V176 Q770 84 955 34 Q1140 84 1140 176 V372 Z" fill="#110d16" stroke="#2a2233" stroke-width="2"/>
+<path d="M782 372 V180 Q782 96 955 48 Q1128 96 1128 180 V372" fill="none" stroke="#1f1828" stroke-width="1"/>
+<g clip-path="url(#window)">
+  <circle cx="955" cy="112" r="28" fill="#e8e2ec"/>
+  <circle cx="966" cy="104" r="26" fill="#110d16"/>
+  <g fill="#e8e2ec">
+    <circle class="star" cx="880" cy="96" r="1.6"/>
+    <circle class="star" style="animation-delay:1.3s" cx="1030" cy="88" r="1.4"/>
+    <circle class="star" style="animation-delay:2.1s" cx="1072" cy="132" r="1.2"/>
+    <circle class="star" style="animation-delay:.7s" cx="840" cy="146" r="1.2"/>
+    <circle class="star" style="animation-delay:2.8s" cx="1004" cy="58" r="1"/>
+  </g>
+</g>
+<line x1="800" y1="164" x2="1110" y2="164" stroke="#2a2233"/>
+<g font-size="16" fill="#e8e2ec">
+  <text class="row" style="animation-delay:.2s" x="798" y="196"><tspan fill="#c4a7e7">officium</tspan><tspan x="886">SRE · Observability</tspan></text>
+  <text class="row" style="animation-delay:.4s" x="798" y="224"><tspan fill="#c4a7e7">vigilia</tspan><tspan x="886">10+ years in prod</tspan></text>
+  <text class="row" style="animation-delay:.6s" x="798" y="252"><tspan fill="#c4a7e7">arma</tspan><tspan x="886">Mimir · Grafana · Alloy</tspan></text>
+  <text class="row" style="animation-delay:.8s" x="798" y="280"><tspan fill="#c4a7e7">regnum</tspan><tspan x="886">Kubernetes · Terraform</tspan></text>
+  <text class="row" style="animation-delay:1s" x="798" y="308"><tspan fill="#c4a7e7">lingua</tspan><tspan x="886">Go · Bash · Python</tspan></text>
+  <text class="row" style="animation-delay:1.2s" x="798" y="336"><tspan fill="#c4a7e7">nox</tspan><tspan x="886">Linux on phones</tspan></text>
+</g>
+</svg>

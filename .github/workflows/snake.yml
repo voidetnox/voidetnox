@@ -1,0 +1,33 @@
+name: Serpent
+
+on:
+  schedule:
+    - cron: '0 1 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/snake.yml]
+
+permissions:
+  contents: write
+
+jobs:
+  snake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/serpent-dark.svg?color_snake=#a3243b&color_dots=#16121b,#2e1f3a,#4b2c5e,#7d4a9e,#c4a7e7&color_dot_border=#0b0a0f&color_background=#0b0a0f
+            dist/serpent-light.svg?color_snake=#7a1a2c&color_dots=#ebedf0,#e3d5f0,#c4a7e7,#8a5cb8,#4b2370
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+          commit_message: 'chore: update serpent [skip ci]'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
