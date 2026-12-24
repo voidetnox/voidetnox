@@ -30,7 +30,7 @@ text { font-family: 'VNM', 'JetBrains Mono', ui-monospace, Menlo, Consolas, mono
 <rect x="16" y="16" width="1168" height="368" fill="none" stroke="#1b1622" stroke-width="1"/>
 <g fill="#a3243b"><path d="M10 10 h22 l-22 22z"/><path d="M1190 10 h-22 l22 22z"/><path d="M10 390 h22 l-22 -22z"/><path d="M1190 390 h-22 l22 -22z"/></g>
 
-<text x="60" y="76" font-size="14" letter-spacing="5" fill="#8a7f94">SRE · OBSERVABILITY · KAZAKHSTAN</text>
+<text x="60" y="76" font-size="14" letter-spacing="5" fill="#8a7f94">DEVOPS · SRE · OBSERVABILITY · KAZAKHSTAN</text>
 <text x="56" y="182" font-size="112" class="bl" fill="#e8e2ec">Void Et Nox</text>
 <text x="62" y="222" font-size="17" letter-spacing="3" fill="#c4a7e7"><tspan fill="#a3243b">✠</tspan> in summo noctis profundae</text>
 
@@ -62,7 +62,7 @@ text { font-family: 'VNM', 'JetBrains Mono', ui-monospace, Menlo, Consolas, mono
 </g>
 <line x1="800" y1="164" x2="1110" y2="164" stroke="#2a2233"/>
 <g font-size="16" fill="#e8e2ec">
-  <text class="row" style="animation-delay:.2s" x="798" y="196"><tspan fill="#c4a7e7">officium</tspan><tspan x="886">SRE · Observability</tspan></text>
+  <text class="row" style="animation-delay:.2s" x="798" y="196"><tspan fill="#c4a7e7">officium</tspan><tspan x="886">DevOps · SRE</tspan></text>
   <text class="row" style="animation-delay:.4s" x="798" y="224"><tspan fill="#c4a7e7">vigilia</tspan><tspan x="886">10+ years in prod</tspan></text>
   <text class="row" style="animation-delay:.6s" x="798" y="252"><tspan fill="#c4a7e7">arma</tspan><tspan x="886">Mimir · Grafana · Alloy</tspan></text>
   <text class="row" style="animation-delay:.8s" x="798" y="280"><tspan fill="#c4a7e7">regnum</tspan><tspan x="886">Kubernetes · Terraform</tspan></text>

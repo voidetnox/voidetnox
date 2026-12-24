@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" alt="Void Et Nox: SRE and observability, in summo noctis profundae" width="100%">
+<img src="assets/banner.svg" alt="Void Et Nox: DevOps, SRE and observability, in summo noctis profundae" width="100%">
 
 <p align="center">
   <img src="https://img.shields.io/badge/Grafana-Mimir%20·%20Loki%20·%20Alloy-c4a7e7?style=for-the-badge&labelColor=0b0a0f&logo=grafana&logoColor=c4a7e7" alt="Grafana stack">
@@ -8,11 +8,11 @@
   <img src="https://img.shields.io/badge/Linux-mainline-a3243b?style=for-the-badge&labelColor=0b0a0f&logo=linux&logoColor=e8e2ec" alt="Linux">
 </p>
 
-<p align="center"><sub>✠ &nbsp; SRE · Observability · Kazakhstan &nbsp; ✠</sub></p>
+<p align="center"><sub>✠ &nbsp; DevOps · SRE · Observability · Kazakhstan &nbsp; ✠</sub></p>
 
 ## ✠ Vigilia
 
-Ten-plus years of keeping production visible. My work is the part nobody sees when it goes right: metrics that scale to billions of series, logs and traces you can actually query, and alerts that only wake a human for a reason. Most of it lives in private repos; this page is what happens after dark.
+DevOps engineer with well over a decade in the trade, now deep in SRE and observability: building, running and keeping production visible. My work is the part nobody sees when it goes right: metrics that scale to billions of series, logs and traces you can actually query, and alerts that only wake a human for a reason. Most of it lives in private repos; this page is what happens after dark.
 
 ## ✠ Nunc · mainline Linux on a Pixel 9 Pro
 
